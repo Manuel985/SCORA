@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use SCORA in your research, please cite this software and the associated CRITIS 2026 paper."
+title: "SCORA: Standard-aligned Countermeasure Optimization for Risk Assessment"
+type: software
+authors:
+  - family-names: Drago
+    given-names: Manuel
+    email: manuel.drago@unifi.it
+    affiliation: "Department of Mathematics and Informatics, University of Florence"
+  - family-names: Lollini
+    given-names: Paolo
+    affiliation: "Department of Mathematics and Informatics, University of Florence"
+  - family-names: Bondavalli
+    given-names: Andrea
+    affiliation: "Department of Mathematics and Informatics, University of Florence"
+version: 1.0.0
+date-released: 2026-08-17
+repository-code: "https://github.com/Manuel985/SCORA"
+license: MIT
